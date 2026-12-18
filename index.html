@@ -6,7 +6,7 @@
 <title>Rooftop Solar in Maharashtra | Ananya Solar Enterprises, Washim</title>
 <meta name="description" content="Rooftop and farm solar across Maharashtra from Washim. Tata Power Solar channel partner. Net metering, subsidy help, free site visit and written quote.">
 <link rel="canonical" href="https://ananyasolar.in/">
-<link rel="icon" id="fav" href="data:,">
+<link rel="icon" id="fav" href="logo.png">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#14283A">
 <meta name="author" content="Ananya Solar Enterprises">
@@ -117,13 +117,13 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#14283A; --slate:#2F4858; --sky:#EAF2F6; --white:#fff;
   --sun:#F2A900; --sun-d:#B87800; --field:#2E6B4B; --line:#CFDCE3;
-  --display:'Bricolage Grotesque',system-ui,sans-serif;
-  --body:'Figtree',system-ui,sans-serif;
+  --display:'Bricolage Grotesque','Noto Sans Devanagari',system-ui,sans-serif;
+  --body:'Figtree','Noto Sans Devanagari',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -185,6 +185,13 @@ section{padding:72px 0}
 .trust ul{list-style:none;padding:0}
 .trust li{padding:12px 0;border-bottom:1px solid var(--line)}
 .trust li b{display:block}
+/* language switch */
+nav{display:flex;align-items:center}
+.lang{display:inline-flex;margin-left:16px;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden}
+.lang button{font:600 .85rem var(--body);padding:6px 10px;border:0;background:#fff;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+html[lang=mr] body{line-height:1.75}
+html[lang=mr] h1,html[lang=mr] h2,html[lang=mr] h3{letter-spacing:0;line-height:1.3}
 /* faq */
 .faq details{border-bottom:1px solid var(--line);padding:14px 0}
 .faq summary{cursor:pointer;font:700 1.1rem var(--display);list-style:none}
@@ -218,6 +225,9 @@ footer a{color:#fff}
   .partner .tp{height:36px}
   .logo{height:38px}
   .lockup{gap:10px}
+  .nav{gap:8px}
+  .lang{margin-left:8px}
+  nav .btn{margin-left:0!important;padding:8px 12px!important;font-size:.9rem}
   .row{grid-template-columns:1fr}
   section{padding:52px 0}
 }
@@ -227,8 +237,9 @@ footer a{color:#fff}
 <body>
 
 <header><div class="wrap nav">
-  <div class="lockup"><a class="brand" href="#top"><img data-img="logo" alt="Ananya Solar Enterprises" class="logo" onload="this.nextElementSibling.style.display='none'" onerror="this.remove()"><b class="nm">Ananya Solar Enterprises</b></a><div class="partner"><img data-img="tata" alt="Tata Power" class="tp"><small>Channel<br>partner</small></div></div>
-  <nav><a href="#home">Home</a><a href="#business">Business</a><a href="#farm">Farm</a><a href="#how">Process</a><a class="btn" href="#contact" style="margin-left:20px;padding:9px 18px">Get a quote</a></nav>
+  <div class="lockup"><a class="brand" href="#top"><img src="logo.png" data-img="logo" alt="Ananya Solar Enterprises" class="logo" onload="this.nextElementSibling.style.display='none'" onerror="this.remove()"><b class="nm">Ananya Solar Enterprises</b></a><div class="partner"><img src="tata-power.jpg" data-img="tata" alt="Tata Power" class="tp"><small>Channel<br>partner</small></div></div>
+  <nav><a href="#home">Home</a><a href="#business">Business</a><a href="#farm">Farm</a><a href="#how">Process</a><a class="btn" href="#contact" style="margin-left:20px;padding:9px 18px">Get a quote</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="mr" aria-pressed="false">मराठी</button></div></nav>
 </div></header>
 
 <main id="top">
@@ -237,7 +248,7 @@ footer a{color:#fff}
     <h1>Stop paying the full light bill. Put your roof to work.</h1>
     <p class="lead">Rooftop solar for homes, shops, factories and farms across Maharashtra, from our base in Washim. We visit, measure, design, install and handle the paperwork.</p>
     <div class="cta"><a class="btn" href="#contact">Book a free site visit</a><a class="btn alt" href="#home">See how it works</a></div>
-    <div class="tpill"><img data-img="tata" alt="Tata Power"><span>Tata Power Solar<br>channel partner</span></div>
+    <div class="tpill"><img src="tata-power.jpg" data-img="tata" alt="Tata Power"><span>Tata Power Solar<br>channel partner</span></div>
   </div>
   <div class="est" aria-labelledby="est-h">
     <h2 id="est-h">What size do I need?</h2>
@@ -337,7 +348,7 @@ footer a{color:#fff}
       </div>
       <div class="row">
         <div class="field"><label for="segment">I need solar for</label>
-          <select id="segment" name="segment"><option>Home</option><option>Business</option><option>Farm</option><option>Not sure</option></select></div>
+          <select id="segment" name="segment"><option value="Home">Home</option><option value="Business">Business</option><option value="Farm">Farm</option><option value="Not sure">Not sure</option></select></div>
         <div class="field"><label for="town">Village or town</label><input id="town" name="town" autocomplete="address-level2"></div>
       </div>
       <div class="field"><label for="billf">Monthly light bill, if you know it (₹)</label><input id="billf" name="bill" inputmode="numeric"></div>
@@ -351,7 +362,7 @@ footer a{color:#fff}
 </main>
 
 <footer><div class="wrap">
-  <div class="tpill"><img data-img="tata" alt="Tata Power"><span>Tata Power Solar channel partner</span></div>
+  <div class="tpill"><img src="tata-power.jpg" data-img="tata" alt="Tata Power"><span>Tata Power Solar channel partner</span></div>
   <p>© <span id="yr"></span> Ananya Solar Enterprises, Karanja Lad, Washim, Maharashtra. Savings and subsidy figures depend on your site, tariff and current government rules.</p>
 </div></footer>
 
@@ -376,6 +387,7 @@ const CONFIG = {
 /* ==================================== */
 
 const $ = id => document.getElementById(id);
+let LANG = "en";
 if (/^https?:$/.test(location.protocol) && /\/index\.html$/.test(location.pathname)) history.replaceState(null, '', location.pathname.replace(/index\.html$/, '') + location.search + location.hash);
 
 /* Images load from files next to index.html: logo.png and tata-power.jpg.
@@ -387,7 +399,8 @@ if (IMGS.logo) $('fav').href = IMGS.logo;
 $("yr").textContent = new Date().getFullYear();
 $("telLink").href = "tel:" + CONFIG.phone; $("telLink").textContent = CONFIG.phoneDisplay;
 $("mailLink").href = "mailto:" + CONFIG.email; $("mailLink").textContent = CONFIG.email;
-$("waBtn").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent("Hello, I want a solar quote.");
+function setWa(){ $("waBtn").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(LANG === "mr" ? "नमस्कार, मला सोलर कोटेशन हवे आहे." : "Hello, I want a solar quote."); }
+setWa();
 
 // Estimator
 const bill = $("bill");
@@ -395,7 +408,7 @@ function est(){
   const b = +bill.value, units = b / 8, kw = Math.max(1, Math.round(units / 120 * 2) / 2);
   $("billOut").textContent = "₹" + b.toLocaleString("en-IN");
   $("kw").textContent = kw + " kW";
-  $("roof").textContent = "~" + Math.round(kw * 100) + " sq ft";
+  $("roof").textContent = "~" + Math.round(kw * 100) + (LANG === "mr" ? " चौ. फूट" : " sq ft");
   return {b, kw};
 }
 bill.addEventListener("input", est); est();
@@ -411,6 +424,17 @@ if (CONFIG.googleFormEmbedUrl) {
   g.firstChild.src = CONFIG.googleFormEmbedUrl;
 }
 
+// Form messages (English, Marathi)
+const MSG = {
+  val: ["Enter your name and a valid mobile number.", "कृपया तुमचे नाव आणि योग्य मोबाईल नंबर टाका."],
+  sending: ["Sending...", "पाठवत आहे..."],
+  thanks: ["Thank you. We will call you soon to fix a site visit.", "धन्यवाद. साइट भेट ठरवण्यासाठी आम्ही लवकरच तुम्हाला कॉल करू."],
+  wa: ["WhatsApp opened with your details. Press send there to reach us.", "तुमच्या माहितीसह व्हॉट्सअॅप उघडले आहे. आम्हाला पाठवण्यासाठी तिथे सेंड दाबा."],
+  err: ["Could not send. Please call us on ", "पाठवता आले नाही. कृपया या क्रमांकावर कॉल करा: "],
+  send: ["Send my details", "माझी माहिती पाठवा"]
+};
+const T = k => MSG[k][LANG === "mr" ? 1 : 0];
+
 // Built-in form
 const form = $("leadForm"), st = $("status");
 function say(msg, cls){ st.className = "status " + cls; st.textContent = msg; }
@@ -418,31 +442,140 @@ form.addEventListener("submit", async e => {
   e.preventDefault();
   const d = Object.fromEntries(new FormData(form));
   if (d.website) return; // honeypot
-  if (!d.name.trim() || !/^[0-9+ ]{10,14}$/.test(d.phone.trim())) { say("Enter your name and a valid mobile number.", "err"); return; }
-  const btn = $("sendBtn"); btn.disabled = true; btn.textContent = "Sending...";
+  if (!d.name.trim() || !/^[0-9+ ]{10,14}$/.test(d.phone.trim())) { say(T("val"), "err"); return; }
+  const btn = $("sendBtn"); btn.disabled = true; btn.textContent = T("sending");
   try {
     if (CONFIG.googleFormAction && CONFIG.googleFormEntries.name) {
       const body = new URLSearchParams();
       for (const k in CONFIG.googleFormEntries) if (CONFIG.googleFormEntries[k]) body.append(CONFIG.googleFormEntries[k], d[k] || "");
       await fetch(CONFIG.googleFormAction, { method: "POST", mode: "no-cors",
         headers: {"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"}, body: body.toString() });
-      form.reset(); say("Thank you. We will call you soon to fix a site visit.", "ok");
+      form.reset(); say(T("thanks"), "ok");
     } else if (CONFIG.googleScriptUrl) {
       await fetch(CONFIG.googleScriptUrl, { method: "POST", mode: "no-cors",
         headers: {"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
         body: new URLSearchParams(d).toString() });
-      form.reset(); say("Thank you. We will call you soon to fix a site visit.", "ok");
+      form.reset(); say(T("thanks"), "ok");
     } else {
       // Fallback with no backend: opens WhatsApp with the details filled in
       const t = `New solar enquiry\nName: ${d.name}\nPhone: ${d.phone}\nFor: ${d.segment}\nPlace: ${d.town}\nBill: ${d.bill}\n${d.message}`;
       window.open("https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(t), "_blank");
-      say("WhatsApp opened with your details. Press send there to reach us.", "ok");
+      say(T("wa"), "ok");
     }
   } catch (err) {
-    say("Could not send. Please call us on " + CONFIG.phoneDisplay + ".", "err");
+    say(T("err") + CONFIG.phoneDisplay + ".", "err");
   }
-  btn.disabled = false; btn.textContent = "Send my details";
+  btn.disabled = false; btn.textContent = T("send");
 });
+
+// ===== English / Marathi switch =====
+const MR = [
+ ['nav a[href="#home"]',0,'घरगुती'],
+ ['nav a[href="#business"]',0,'व्यवसाय'],
+ ['nav a[href="#farm"]',0,'शेती'],
+ ['nav a[href="#how"]',0,'प्रक्रिया'],
+ ['nav a.btn',0,'कोटेशन मिळवा'],
+ ['.partner small',0,'चॅनल<br>पार्टनर'],
+ ['.hero h1',0,'वीज बिल पूर्ण भरणे थांबवा. तुमच्या छताला कामाला लावा.'],
+ ['.hero p.lead',0,'आमचे केंद्र वाशीम येथे असून महाराष्ट्रभर घरे, दुकाने, कारखाने आणि शेतांसाठी रूफटॉप सोलर. आम्ही भेट देतो, मोजमाप करतो, डिझाइन करतो, बसवतो आणि सर्व कागदपत्रे सांभाळतो.'],
+ ['.hero .cta a',0,'मोफत साइट भेट बुक करा'],
+ ['.hero .cta a',1,'हे कसे चालते ते पहा'],
+ ['.hero .tpill span',0,'टाटा पॉवर सोलर<br>चॅनल पार्टनर'],
+ ['#est-h',0,'मला किती क्षमता लागेल?'],
+ ['label[for=bill]',0,'तुमचे सरासरी मासिक वीज बिल'],
+ ['.res div span',0,'सुचवलेली सिस्टीम क्षमता'],
+ ['.res div span',1,'सावलीमुक्त छत आवश्यक'],
+ ['.est .fine',0,'फक्त अंदाजे आकडेवारी (सुमारे ₹8 प्रति युनिट, प्रति kW दरमहा सुमारे 120 युनिट). खरा आकडा साइट भेटीत कळतो.'],
+ ['#useEst',0,'या क्षमतेसाठी कोटेशन मिळवा'],
+ ['#home > .wrap > h2',0,'प्रत्येक प्रकारच्या छतासाठी आणि शेतासाठी सोलर'],
+ ['#home > .wrap > p',0,'तुमच्या गरजेशी जुळणारा पर्याय निवडा. प्रत्येकाचे आकारमान, मंजुऱ्या आणि परतावा वेगळा असतो.'],
+ ['#home-card h3',0,'घरे'],
+ ['#home-card > p',0,'1 ते 10 kW ची रूफटॉप सिस्टीम जी मासिक बिल कमी करते.'],
+ ['#home-card li',0,'वितरण कंपनीसोबत नेट मीटरिंग'],
+ ['#home-card li',1,'पात्र असल्यास पीएम सूर्य घर अनुदानासाठी अर्ज करण्यास मदत'],
+ ['#home-card li',2,'बँक कर्जाबाबत मार्गदर्शन'],
+ ['#home-card a.more',0,'घरगुती सोलरबद्दल विचारा'],
+ ['#business h3',0,'दुकाने, कार्यालये आणि कारखाने'],
+ ['#business > p',0,'तुमच्या दिवसाच्या विजेच्या वापरानुसार मोठ्या रूफटॉप सिस्टीम.'],
+ ['#business li',0,'तुम्ही तयार केलेल्या प्रत्येक युनिटवर कमी खर्च'],
+ ['#business li',1,'प्रवेगक घसारा (accelerated depreciation) लाभ; तुमच्या सीए सोबत खात्री करा'],
+ ['#business li',2,'छताची रचना आणि लोडची तपासणी समाविष्ट'],
+ ['#business a.more',0,'व्यावसायिक सोलरबद्दल विचारा'],
+ ['#farm h3',0,'शेती'],
+ ['#farm > p',0,'सिंचनासाठी सोलर पंप आणि शेतातील सिस्टीम.'],
+ ['#farm li',0,'लोडशेडिंगवर अवलंबून न राहता दिवसा सिंचन'],
+ ['#farm li',1,'राज्य सरकारच्या कृषी सोलर पंप योजनांबाबत मार्गदर्शन'],
+ ['#farm li',2,'बोअरवेलची खोली आणि क्षेत्रफळानुसार पंपाची क्षमता'],
+ ['#farm a.more',0,'शेतीसाठी सोलरबद्दल विचारा'],
+ ['#how h2',0,'पहिल्या कॉलपासून पहिल्या युनिटपर्यंत'],
+ ['.steps div',0,'<b>आम्ही भेट देतो</b>छत, सावली, रचना आणि तुमचे शेवटचे वीज बिल पाहतो.'],
+ ['.steps div',1,'<b>तुम्हाला कोटेशन मिळते</b>सिस्टीम क्षमता, ब्रँड, किंमत आणि अपेक्षित बचत लेखी स्वरूपात.'],
+ ['.steps div',2,'<b>आम्ही बसवतो</b>स्ट्रक्चर, पॅनेल, इन्व्हर्टर, अर्थिंग आणि वायरिंग.'],
+ ['.steps div',3,'<b>आम्ही जोडतो</b>मीटर आणि वीज कंपनीची कागदपत्रे तुमच्यासोबत पूर्ण करतो.'],
+ ['.trust h2',0,'वाशीम आणि महाराष्ट्रातील लोक आम्हाला का बोलावतात'],
+ ['.trust > div > p',0,'आमचे केंद्र कारंजा लाड, वाशीम येथे आहे, त्यामुळे जवळच्या भागात साइट भेट अगदी जवळची असते आणि सर्व्हिससाठी दुसऱ्या शहरातून कोणी येण्याची वाट पाहावी लागत नाही.'],
+ ['.trust li',0,'<b>टाटा पॉवर सोलर चॅनल पार्टनर</b>भारतात दीर्घ अनुभव असलेल्या ब्रँडचे पॅनेल आणि इन्व्हर्टर.'],
+ ['.trust li',1,'<b>सुरुवातीपासून शेवटपर्यंत एकच टीम</b>सर्वेक्षण, डिझाइन, स्थापना आणि कागदपत्रे एकाच ठिकाणी.'],
+ ['.trust li',2,'<b>स्पष्ट लेखी कोटेशन</b>निर्णय घेण्याआधी तुम्हाला क्षमता, ब्रँड आणि किंमत दिसते.'],
+ ['#faq h2',0,'महाराष्ट्रात आम्हाला विचारले जाणारे सोलर प्रश्न'],
+ ['#faq summary',0,'महाराष्ट्रात घरासाठी रूफटॉप सोलरचा खर्च किती येतो?'],
+ ['#faq details p',0,'खर्च सिस्टीमची क्षमता, पॅनेल आणि इन्व्हर्टरचा ब्रँड आणि तुमचे छत यावर अवलंबून असतो. बहुतेक घरांना 2 ते 5 kW लागते. मोफत साइट भेटीनंतर आम्ही क्षमता, ब्रँड आणि किंमत असलेले लेखी कोटेशन देतो.'],
+ ['#faq summary',1,'मला किती क्षमतेची सोलर सिस्टीम लागेल?'],
+ ['#faq details p',1,'अंदाजे: तुमचे मासिक वीज बिल सुमारे ₹8 ने भागा म्हणजे युनिट मिळतील, नंतर ते प्रति kW दरमहा सुमारे 120 युनिटने भागा. ₹3,000 च्या बिलासाठी सुमारे 3 kW लागते. अचूक आकडा साइट भेटीत मिळतो.'],
+ ['#faq summary',2,'सोलरसाठी किती छताची जागा लागते?'],
+ ['#faq details p',2,'प्रति kW साधारण 100 ते 120 चौ. फूट सावलीमुक्त छत. 3 kW साठी सुमारे 300 ते 360 चौ. फूट लागते.'],
+ ['#faq summary',3,'घरगुती सोलरसाठी सरकारी अनुदान आहे का?'],
+ ['#faq details p',3,'महाराष्ट्रातील पात्र घरे पीएम सूर्य घर योजनेअंतर्गत अर्ज करू शकतात. अनुदानाची रक्कम आणि नियम बदलत असतात, म्हणून आम्ही सध्याची पात्रता तपासून अर्जात मदत करतो.'],
+ ['#faq summary',4,'सोलरवर माझा शेतातील पंप चालेल का?'],
+ ['#faq details p',4,'होय. सोलर पंप दिवसाच्या उन्हावर चालतात, लोडशेडिंगवर अवलंबून नसतात. पंपाची क्षमता बोअरवेलची खोली आणि क्षेत्रफळावर अवलंबून असते. राज्याच्या कृषी सोलर पंप योजनांबाबतही आम्ही मार्गदर्शन करतो.'],
+ ['#faq summary',5,'तुम्ही संपूर्ण महाराष्ट्रात सोलर बसवता का?'],
+ ['#faq details p',5,'होय. आमचे केंद्र कारंजा लाड, वाशीम येथे आहे आणि आम्ही महाराष्ट्रभर रूफटॉप व शेतीसाठी सोलर प्रकल्प घेतो. तुमचे गाव किंवा शहर सांगून कॉल किंवा व्हॉट्सअॅप करा, आम्ही साइट भेट निश्चित करू.'],
+ ['#faq summary',6,'एमएसईडीसीएलसोबत नेट मीटरिंग कसे काम करते?'],
+ ['#faq details p',6,'नेट मीटरिंगमध्ये तुमची सोलर सिस्टीम ग्रिडला पाठवत असलेली युनिट्स तुम्ही वापरलेल्या युनिट्सशी समायोजित केली जातात आणि बिल फरकावर आधारित येते. एमएसईडीसीएल (महावितरण) कडे अर्ज आणि मीटरच्या कामात आम्ही मदत करतो.'],
+ ['#faq summary',7,'महाराष्ट्रातील शेतकऱ्यांसाठी कोणत्या सोलर पंप योजना उपलब्ध आहेत?'],
+ ['#faq details p',7,'महाराष्ट्रातील शेतकरी पीएम-कुसुम सारख्या केंद्र आणि राज्य सोलर पंप योजना पाहू शकतात. पात्रता आणि नियम बदलत असतात, म्हणून तुमच्या जमिनीला काय लागू होते ते आम्ही तपासून प्रक्रियेत मदत करतो.'],
+ ['#contact h2',0,'तुमच्या जागेबद्दल सांगा'],
+ ['.info p',0,'फॉर्म भरा, आम्ही तुम्हाला कॉल करून साइट भेट ठरवू. कोणतेही पैसे नाहीत, कोणतेही बंधन नाही.'],
+ ['.info p:nth-of-type(2) > b',0,'फोन'],
+ ['.info p:nth-of-type(3) > b',0,'ईमेल'],
+ ['.info p:nth-of-type(4)',0,'<b>पत्ता</b><br>अनन्या सोलर एंटरप्रायझेस, कारंजा लाड, जि. वाशीम, महाराष्ट्र'],
+ ['label[for=name]',0,'तुमचे नाव'],
+ ['label[for=phone]',0,'मोबाईल नंबर'],
+ ['label[for=segment]',0,'मला सोलर हवे आहे'],
+ ['#segment option',0,'घर'],
+ ['#segment option',1,'व्यवसाय'],
+ ['#segment option',2,'शेती'],
+ ['#segment option',3,'खात्री नाही'],
+ ['label[for=town]',0,'गाव किंवा शहर'],
+ ['label[for=billf]',0,'मासिक वीज बिल, माहीत असल्यास (₹)'],
+ ['label[for=msg]',0,'आणखी काही सांगायचे असल्यास'],
+ ['#sendBtn',0,'माझी माहिती पाठवा'],
+ ['footer .tpill span',0,'टाटा पॉवर सोलर चॅनल पार्टनर'],
+ ['footer .wrap > p',0,'© <span id="yr"></span> अनन्या सोलर एंटरप्रायझेस, कारंजा लाड, वाशीम, महाराष्ट्र. बचत आणि अनुदानाचे आकडे तुमची साइट, वीज दर आणि सध्याच्या सरकारी नियमांवर अवलंबून असतात.']
+];
+
+function setLang(l){
+  LANG = l === "mr" ? "mr" : "en";
+  document.documentElement.lang = LANG === "mr" ? "mr" : "en-IN";
+  MR.forEach(([sel, i, html]) => {
+    const el = document.querySelectorAll(sel)[i];
+    if (!el) return;
+    if (!("en" in el.dataset)) el.dataset.en = el.innerHTML;
+    el.innerHTML = LANG === "mr" ? html : el.dataset.en;
+  });
+  $("phone").placeholder = LANG === "mr" ? "10 अंकी नंबर" : "10-digit number";
+  $("waBtn").setAttribute("aria-label", LANG === "mr" ? "व्हॉट्सअॅपवर चॅट करा" : "Chat with us on WhatsApp");
+  $("yr").textContent = new Date().getFullYear();
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === LANG)));
+  est(); setWa();
+  try { localStorage.setItem("lang", LANG); } catch (e) {}
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+(function(){
+  let l = new URLSearchParams(location.search).get("lang");
+  if (!l) { try { l = localStorage.getItem("lang"); } catch (e) {} }
+  if (l === "mr") setLang("mr");
+})();
 </script>
 </body>
 </html>
